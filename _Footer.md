@@ -1,2 +1,1 @@
----
-**BotServer** is under the MIT license and his author is RedsTom.
+**BotServer** is under the MIT license and its author is RedsTom.
