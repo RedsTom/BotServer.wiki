@@ -6,4 +6,4 @@ Welcome to the BotServer wiki!
 Bot server is a project that permits you to create super modular bots.
 It is based on the Javacord discord api client.
 
-## Installation :
+## (Setup)[https://github.com/RedsTom/BotServer/wiki/Setup]
